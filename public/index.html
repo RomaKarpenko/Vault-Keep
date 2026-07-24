@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>VaultKeep — вхід</title>
+<link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+<div class="auth-shell">
+  <aside class="auth-aside">
+    <div class="auth-aside-copy">
+      <div class="brand brand-hero">
+        <span class="seal">
+          <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="17" cy="17" r="16" stroke="#c9a15a" stroke-width="1.4"/>
+            <circle cx="17" cy="17" r="12" stroke="#c9a15a" stroke-width="0.8" opacity="0.5"/>
+            <circle cx="17" cy="13.5" r="3.4" fill="#c9a15a"/>
+            <path d="M14.2 16.8L11.5 24H22.5L19.8 16.8Z" fill="#c9a15a"/>
+          </svg>
+        </span>
+        <span class="brand-name">VaultKeep</span>
+      </div>
+      <h1>Один ключ до всіх&nbsp;паролів.</h1>
+      <p>
+        Кожен пароль у вашому сховищі шифрується окремим ключем ще до запису в базу даних.
+        Навіть якщо хтось отримає доступ до файлу бази — без майстер-ключа сервера
+        записи залишаться нечитабельним набором байтів.
+      </p>
+    </div>
+    <p class="auth-aside-footnote">VaultKeep · сховище облікових даних для команди чи для себе</p>
+  </aside>
+
+  <main class="auth-main">
+    <div class="auth-card">
+      <div class="brand">
+        <span class="seal">
+          <svg width="28" height="28" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="17" cy="17" r="16" stroke="#c9a15a" stroke-width="1.4"/>
+            <circle cx="17" cy="13.5" r="3.4" fill="#c9a15a"/>
+            <path d="M14.2 16.8L11.5 24H22.5L19.8 16.8Z" fill="#c9a15a"/>
+          </svg>
+        </span>
+        <span class="brand-name">VaultKeep</span>
+      </div>
+
+      <h2>З поверненням</h2>
+      <p class="auth-subtitle">Увійдіть, щоб відкрити своє сховище.</p>
+
+      <div class="error-banner" id="error-banner"></div>
+
+      <form id="login-form" novalidate>
+        <div class="field">
+          <label for="email">Електронна пошта</label>
+          <input type="email" id="email" name="email" autocomplete="email" required />
+        </div>
+        <div class="field">
+          <label for="password">Пароль</label>
+          <input type="password" id="password" name="password" autocomplete="current-password" required />
+        </div>
+        <button type="submit" class="btn btn-primary">Увійти</button>
+      </form>
+
+      <p class="auth-switch">Ще немає акаунта? <a href="./register.html">Зареєструватися</a></p>
+    </div>
+  </main>
+</div>
+
+<script src="./js/api.js"></script>
+<script src="./js/auth.js"></script>
+</body>
+</html>
